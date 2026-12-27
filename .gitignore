@@ -1,0 +1,10 @@
+# Compiled Java files
+*.class
+classes/
+
+# IDE configuration
+.projectConfig.json
+
+# Git
+.git/
+
